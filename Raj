@@ -1,0 +1,13 @@
+#include <iostream>
+using namespace std;
+
+// This is your "sub" routine
+int subtract(int x, int y) {
+    return x - y;
+}
+
+int main() {
+    int result = subtract(100, 45); // Calling the function
+    cout << "The result is: " << result << endl;
+    return 0;
+}
